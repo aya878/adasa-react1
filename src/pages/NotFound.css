@@ -1,0 +1,80 @@
+.not-found-page {
+  min-height: 100vh;
+  background: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px 60px;
+  text-align: center;
+  direction: ltr;
+}
+
+.not-found-content {
+  max-width: 600px;
+  width: 100%;
+}
+
+.not-found-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 25px;
+  border-radius: 22px;
+  background: rgba(249, 115, 22, 0.12);
+  color: #f97316;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.not-found-content h1 {
+  font-size: 120px;
+  font-weight: 800;
+  line-height: 1;
+  color: #f97316;
+  margin-bottom: 20px;
+}
+
+.not-found-content h2 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.not-found-content p {
+  color: #a1a1aa;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.not-found-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  border-radius: 12px;
+  background: #f97316;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.not-found-button:hover {
+  background: #ea580c;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .not-found-content h1 {
+    font-size: 90px;
+  }
+
+  .not-found-content h2 {
+    font-size: 25px;
+  }
+
+  .not-found-content p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,244 @@
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  background: #0a0a0a;
+  color: #d4d4d4;
+  border-top: 1px solid #262626;
+}
+
+.footer-glow {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.footer-glow-one {
+  top: 0;
+  left: 25%;
+  background: rgba(249, 115, 22, 0.05);
+}
+
+.footer-glow-two {
+  bottom: 0;
+  right: 25%;
+  background: rgba(234, 179, 8, 0.05);
+}
+
+.footer-container {
+  position: relative;
+  max-width: 1280px;
+  margin: auto;
+  padding: 64px 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 48px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.footer-logo-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  border-radius: 12px;
+  color: white;
+  font-size: 22px;
+  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.3);
+  transition: 0.3s;
+}
+
+.footer-logo:hover .footer-logo-icon {
+  transform: scale(1.05);
+}
+
+.footer-brand > p,
+.footer-column > p {
+  color: #737373;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #161616;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  color: #737373;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: white;
+  border-color: transparent;
+  transform: scale(1.1);
+}
+
+.footer-column h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.footer-column h3::before {
+  content: "";
+  width: 32px;
+  height: 2px;
+  background: linear-gradient(to right, #f97316, #eab308);
+  border-radius: 10px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 16px;
+}
+
+.footer-column li a {
+  color: #737373;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-column li a:hover {
+  color: #f97316;
+  padding-right: 5px;
+}
+
+.footer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 16px;
+  background: #161616;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+.footer-form input:focus {
+  border-color: #f97316;
+}
+
+.footer-form button {
+  padding: 13px;
+  background: linear-gradient(to right, #f97316, #ea580c);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-form button:hover {
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  position: relative;
+  border-top: 1px solid #262626;
+}
+
+.footer-bottom-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+  color: #525252;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #f97316;
+}
+
+.footer-bottom-container > div {
+  display: flex;
+  gap: 24px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer-container {
+    padding: 50px 20px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-bottom-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-bottom-container > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
